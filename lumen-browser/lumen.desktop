@@ -1,9 +1,0 @@
-[Desktop Entry]
-Name=Lumen Browser
-Comment=Modern mobile browser
-Exec=lumen-browser
-Icon=assets/logo.svg
-Terminal=false
-Type=Application
-X-Lomiri-Touch=true
-X-Lomiri-Default-Department-ID=accessories
