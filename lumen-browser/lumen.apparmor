@@ -1,0 +1,29 @@
+{
+  "policy_version": "@APPARMOR_POLICY@",
+  "template": "ubuntu-webapp",
+  "policy_groups": [
+    "networking",
+    "webview",
+    "audio",
+    "video",
+    "content_exchange",
+    "music_files",
+    "picture_files"
+  ],
+  "write_path": [
+    "@{HOME}/Downloads/",
+    "@{HOME}/Downloads/**",
+    "@{HOME}/Music/",
+    "@{HOME}/Music/**",
+    "@{HOME}/Documents/",
+    "@{HOME}/Documents/**",
+    "@{HOME}/Pictures/",
+    "@{HOME}/Pictures/**",
+    "@{HOME}/.local/share/lumen-browser-lite/",
+    "@{HOME}/.local/share/lumen-browser-lite/**",
+    "@{HOME}/.cache/lumen-browser-lite/",
+    "@{HOME}/.cache/lumen-browser-lite/**",
+    "@{HOME}/.config/lumen-browser-lite/",
+    "@{HOME}/.config/lumen-browser-lite/**"
+  ]
+}
